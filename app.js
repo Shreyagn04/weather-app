@@ -63,7 +63,7 @@ function updateWeatherIcon(weatherType) {
 }
 
 btn.addEventListener("click", () => {
-    console.log("Button was clicked!"); // This should show up in your Console
+    console.log("Searching weather..."); // This should show up in your Console
     const city = input.value;
     if (city) {
         getWeather(city);
